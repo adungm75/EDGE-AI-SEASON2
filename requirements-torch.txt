@@ -1,0 +1,12 @@
+# Env 1 (Python 3.14, CUDA 12.8): detection training + ONNX export
+# Scripts: det_train.py, det_export.py, det_count.py
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+ultralytics==8.4.215
+opencv-python-headless==5.1.0.95
+numpy==2.5.4
+pandas==3.1.1
+onnx==1.23.2
+onnxslim==0.1.99
+thop==0.1.1.post2209072238

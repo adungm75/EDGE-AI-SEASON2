@@ -1,0 +1,36 @@
+# Whitelist: only source code, configs, final models, training logs and the submission are tracked.
+# Competition data (egde-ai-challenge-2026-lan-2-qualifiers/) is NOT redistributed.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements-*.txt
+!/submission.csv
+!/work/
+
+/work/*
+!/work/*.py
+!/work/det_models/
+/work/det_models/*
+!/work/det_models/B_dw.yaml
+
+!/work/exp_B/
+/work/exp_B/*
+!/work/exp_B/detector_int8.tflite
+!/work/exp_B/strides.txt
+!/work/exp_B/best_ep155.pt
+!/work/exp_B/model.onnx
+
+!/work/intent_out/
+/work/intent_out/*
+!/work/intent_out/intent_textcnn_int8.tflite
+!/work/intent_out/vocab.json
+!/work/intent_out/intent_pred_tflite.csv
+
+!/work/runs/
+/work/runs/*
+!/work/runs/B_dw_320_b32/
+/work/runs/B_dw_320_b32/*
+!/work/runs/B_dw_320_b32/args.yaml
+!/work/runs/B_dw_320_b32/results.csv
+!/work/runs/B_dw_320_b32/results.png

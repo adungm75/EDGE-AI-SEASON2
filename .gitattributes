@@ -1,0 +1,6 @@
+# keep data files byte-exact (submission hash must match across OSes)
+*.csv -text
+*.json -text
+*.tflite binary
+*.onnx binary
+*.pt binary
