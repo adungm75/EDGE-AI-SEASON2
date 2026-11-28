@@ -1,3 +1,27 @@
+# Edge AI Challenge 2026 — Vòng chung kết (ESP32-S3 + OV7670)
+
+Firmware nằm trong `firmware/` (xuất phát từ repo mẫu của BTC, ESP-IDF 6.1.1, TFLite Micro). Chạy hoàn toàn trên thiết bị,
+ESP32-S3 phát WiFi `ESP32S3-INFER` (Access Point, không Internet), web server ở `http://192.168.4.1/`.
+
+- Nút **Run** chụp một frame từ OV7670 trên board, chạy Detect + Intent rồi trả kết quả; web hiển thị đối tượng,
+  score từng đối tượng, thời gian Detect / Intent và **tổng latency**. Frame mà model vừa dùng lấy ở `/last.jpg`.
+  (Vẫn có thể tải ảnh lên để thử.)
+- Detection: `work/exp_F2/detector_int8.tflite` (184,856 tham số, cùng kiến trúc `work/det_models/B_dw.yaml`), 4 output
+  (box ltrb + logit lớp ở stride 8 và 16); giải mã trong `firmware/main/logic.c` (`decode_level`, `nms_dets`).
+- Intent: TextCNN INT8 của vòng loại (31,283 tham số, 24 token). Tổng tham số hai model < 400K.
+- Build: `cd firmware && idf.py set-target esp32s3 && idf.py build flash` (PSRAM Octal, flash 4 MB trong `sdkconfig.defaults`).
+
+## Khai báo dữ liệu / pretrained (vòng chung kết)
+
+- Detection F2 được **fine-tune từ trọng số của chính đội** (`work/exp_B/best_ep155.pt`, train từ đầu ở vòng loại),
+  không dùng trọng số pretrained bên ngoài.
+- Dữ liệu: ảnh `train/` của BTC, thêm (1) bản sao **làm xấu giống camera OV7670** (`work/dom_make.py`: lệch màu, giảm tương phản,
+  blur, nhiễu, lượng tử RGB565, JPEG) và (2) **dữ liệu ngoài**: ảnh texture từ Describable Textures Dataset (DTD,
+  Cimpoi et al. 2014) làm ảnh nền không có vật thể (`work/neg_make.py`). Scale/xoay/lật mạnh hơn khi train
+  (`work/det_finetune.py`). Đánh giá: `work/eval_dom.py`.
+
+---
+
 # Edge AI Challenge 2026 (lần 2) — Vòng loại
 
 Hai mô hình TFLite INT8 cho ESP32-S3 (TFLite Micro):

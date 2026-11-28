@@ -7,6 +7,7 @@
 !/requirements-*.txt
 !/submission.csv
 !/work/
+!/firmware/
 
 /work/*
 !/work/*.py
@@ -34,3 +35,21 @@
 !/work/runs/B_dw_320_b32/args.yaml
 !/work/runs/B_dw_320_b32/results.csv
 !/work/runs/B_dw_320_b32/results.png
+
+# Finals: firmware sources are tracked; build output and local config are not
+/firmware/build/
+/firmware/managed_components/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+
+!/work/exp_F2/
+/work/exp_F2/*
+!/work/exp_F2/detector_int8.tflite
+!/work/exp_F2/strides.txt
+!/work/exp_F2/best.pt
+!/work/exp_F2/model.onnx
+
+!/work/runs/F2_neg/
+/work/runs/F2_neg/*
+!/work/runs/F2_neg/args.yaml
+!/work/runs/F2_neg/results.csv
