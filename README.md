@@ -1,4 +1,4 @@
-# Edge AI Challenge 2026 — Vòng chung kết (ESP32-S3 + OV7670)
+﻿# Edge AI Challenge 2026 — Vòng chung kết (ESP32-S3 + OV7670)
 
 Firmware nằm trong `firmware/` (xuất phát từ repo mẫu của BTC, ESP-IDF 6.1.1, TFLite Micro). Chạy hoàn toàn trên thiết bị,
 ESP32-S3 phát WiFi `ESP32S3-INFER` (Access Point, không Internet), web server ở `http://192.168.4.1/`.
@@ -8,7 +8,7 @@ ESP32-S3 phát WiFi `ESP32S3-INFER` (Access Point, không Internet), web server 
   (Vẫn có thể tải ảnh lên để thử.)
 - Detection: `work/exp_F2/detector_int8.tflite` (184,856 tham số, cùng kiến trúc `work/det_models/B_dw.yaml`), 4 output
   (box ltrb + logit lớp ở stride 8 và 16); giải mã trong `firmware/main/logic.c` (`decode_level`, `nms_dets`).
-- Intent: TextCNN INT8 của vòng loại (31,283 tham số, 24 token). Tổng tham số hai model < 400K.
+- Intent: TextCNN INT8 (~32K tham số, 24 token, tra embedding bằng GATHER thuần vì TFLite Micro không chạy SELECT_V2 int32; huấn luyện thêm câu hỏi tự nhiên `work/intent_extra.csv`). Tổng tham số hai model < 400K.
 - Build: `cd firmware && idf.py set-target esp32s3 && idf.py build flash` (PSRAM Octal, flash 4 MB trong `sdkconfig.defaults`).
 
 ## Khai báo dữ liệu / pretrained (vòng chung kết)

@@ -53,3 +53,5 @@
 /work/runs/F2_neg/*
 !/work/runs/F2_neg/args.yaml
 !/work/runs/F2_neg/results.csv
+
+!/work/intent_extra.csv

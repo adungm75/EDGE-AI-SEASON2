@@ -1,0 +1,330 @@
+text,intent
+ban oi co bao nhieu chai nuoc,COUNT
+co bao nhieu chuot,COUNT
+co bao nhieu hop,COUNT
+co bao nhieu cuon sach,COUNT
+cho toi hoi co bao nhieu chai,COUNT
+hay cho biet co bao nhieu xe oto do choi,COUNT
+ban oi co bao nhieu sach trong anh,COUNT
+xin hoi co bao nhieu xe do choi trong anh,COUNT
+cho minh hoi co bao nhieu cuon sach trong anh,COUNT
+co bao nhieu coc trong anh,COUNT
+xin hoi co bao nhieu hop giay trong anh,COUNT
+co bao nhieu chai trong anh,COUNT
+dem so hop giay,COUNT
+dem so coc,COUNT
+dem so dien thoai,COUNT
+ban oi dem so chai nuoc,COUNT
+ban oi dem so xe oto do choi,COUNT
+dem so coc nuoc,COUNT
+dem dien thoai giup minh,COUNT
+ban oi dem chuot giup minh,COUNT
+xin hoi dem hop giup minh,COUNT
+cho minh hoi dem sach giup minh,COUNT
+dem cuon sach giup minh,COUNT
+cho toi hoi dem chai nuoc giup minh,COUNT
+cho minh hoi co may xe do choi trong anh,COUNT
+co may dien thoai trong anh,COUNT
+cho toi hoi co may chuot may tinh trong anh,COUNT
+co may chuot trong anh,COUNT
+cho minh hoi co may coc trong anh,COUNT
+cho toi hoi co may hop trong anh,COUNT
+so luong chuot la bao nhieu,COUNT
+so luong xe oto do choi la bao nhieu,COUNT
+cho minh hoi so luong hop la bao nhieu,COUNT
+so luong dien thoai la bao nhieu,COUNT
+cho toi hoi so luong chuot may tinh la bao nhieu,COUNT
+xin hoi so luong cuon sach la bao nhieu,COUNT
+hay cho biet trong anh co bao nhieu chai,COUNT
+trong anh co bao nhieu cuon sach,COUNT
+trong anh co bao nhieu xe do choi,COUNT
+ban oi trong anh co bao nhieu hop,COUNT
+trong anh co bao nhieu coc nuoc,COUNT
+ban oi trong anh co bao nhieu hop giay,COUNT
+hay cho biet co tat ca bao nhieu xe oto do choi,COUNT
+co tat ca bao nhieu hop,COUNT
+cho toi hoi co tat ca bao nhieu cuon sach,COUNT
+cho minh hoi co tat ca bao nhieu chuot may tinh,COUNT
+co tat ca bao nhieu coc nuoc,COUNT
+xin hoi co tat ca bao nhieu chuot,COUNT
+cho toi hoi bao nhieu coc dang co,COUNT
+cho minh hoi bao nhieu sach dang co,COUNT
+bao nhieu hop dang co,COUNT
+cho minh hoi bao nhieu cuon sach dang co,COUNT
+cho toi hoi bao nhieu coc nuoc dang co,COUNT
+cho minh hoi bao nhieu dien thoai dang co,COUNT
+dem xem co bao nhieu dien thoai,COUNT
+dem xem co bao nhieu coc,COUNT
+dem xem co bao nhieu coc nuoc,COUNT
+xin hoi dem xem co bao nhieu hop giay,COUNT
+dem xem co bao nhieu chuot,COUNT
+ban oi dem xem co bao nhieu xe oto do choi,COUNT
+co chuot may tinh hay khong,EXIST
+co chai nuoc hay khong,EXIST
+co hop hay khong,EXIST
+hay cho biet co chuot hay khong,EXIST
+cho toi hoi co xe oto do choi hay khong,EXIST
+ban oi co xe do choi hay khong,EXIST
+co dien thoai khong,EXIST
+xin hoi co chuot may tinh khong,EXIST
+cho toi hoi co chai nuoc khong,EXIST
+co hop giay khong,EXIST
+co xe do choi khong,EXIST
+xin hoi co coc khong,EXIST
+hay cho biet trong anh co chuot khong,EXIST
+cho toi hoi trong anh co dien thoai khong,EXIST
+hay cho biet trong anh co xe oto do choi khong,EXIST
+cho minh hoi trong anh co chai nuoc khong,EXIST
+cho minh hoi trong anh co chuot may tinh khong,EXIST
+hay cho biet trong anh co coc nuoc khong,EXIST
+hay cho biet co xe do choi trong anh khong,EXIST
+cho toi hoi co dien thoai trong anh khong,EXIST
+co coc trong anh khong,EXIST
+co hop giay trong anh khong,EXIST
+hay cho biet co cuon sach trong anh khong,EXIST
+cho minh hoi co chuot may tinh trong anh khong,EXIST
+anh co cuon sach khong,EXIST
+cho minh hoi anh co hop giay khong,EXIST
+cho toi hoi anh co chuot may tinh khong,EXIST
+cho minh hoi anh co hop khong,EXIST
+hay cho biet anh co coc khong,EXIST
+cho minh hoi anh co chai nuoc khong,EXIST
+hay cho biet kiem tra xem co hop giay khong,EXIST
+cho minh hoi kiem tra xem co chuot may tinh khong,EXIST
+cho toi hoi kiem tra xem co chuot khong,EXIST
+cho minh hoi kiem tra xem co hop khong,EXIST
+hay cho biet kiem tra xem co dien thoai khong,EXIST
+cho minh hoi kiem tra xem co chai khong,EXIST
+cho toi hoi co thay cuon sach nao khong,EXIST
+xin hoi co thay coc nuoc nao khong,EXIST
+cho toi hoi co thay chuot may tinh nao khong,EXIST
+co thay hop nao khong,EXIST
+hay cho biet co thay chai nuoc nao khong,EXIST
+cho toi hoi co thay chuot nao khong,EXIST
+cho toi hoi tren ban co hop khong,EXIST
+hay cho biet tren ban co cuon sach khong,EXIST
+cho minh hoi tren ban co dien thoai khong,EXIST
+tren ban co chuot may tinh khong,EXIST
+xin hoi tren ban co coc nuoc khong,EXIST
+tren ban co sach khong,EXIST
+chai nuoc co trong anh khong,EXIST
+ban oi hop giay co trong anh khong,EXIST
+cuon sach co trong anh khong,EXIST
+hay cho biet xe do choi co trong anh khong,EXIST
+chuot co trong anh khong,EXIST
+ban oi coc nuoc co trong anh khong,EXIST
+co hop giay hay ko,EXIST
+co coc nuoc hay ko,EXIST
+co dien thoai hay ko,EXIST
+co chai hay ko,EXIST
+cho toi hoi co xe oto do choi hay ko,EXIST
+co sach hay ko,EXIST
+cho toi hoi xe oto do choi nam o dau,LOCATION
+xin hoi sach nam o dau,LOCATION
+cuon sach nam o dau,LOCATION
+ban oi chai nam o dau,LOCATION
+ban oi xe do choi nam o dau,LOCATION
+cho toi hoi hop giay nam o dau,LOCATION
+cho toi hoi chai o dau,LOCATION
+hop o dau,LOCATION
+cho minh hoi xe do choi o dau,LOCATION
+chuot o dau,LOCATION
+cho minh hoi coc nuoc o dau,LOCATION
+cho toi hoi coc o dau,LOCATION
+cho toi hoi chai nuoc nam o vi tri nao,LOCATION
+hay cho biet chuot nam o vi tri nao,LOCATION
+hop nam o vi tri nao,LOCATION
+dien thoai nam o vi tri nao,LOCATION
+xin hoi xe do choi nam o vi tri nao,LOCATION
+hay cho biet cuon sach nam o vi tri nao,LOCATION
+xin hoi vi tri cua sach o dau,LOCATION
+vi tri cua dien thoai o dau,LOCATION
+cho toi hoi vi tri cua chai nuoc o dau,LOCATION
+vi tri cua coc o dau,LOCATION
+cho toi hoi vi tri cua hop o dau,LOCATION
+xin hoi vi tri cua chai o dau,LOCATION
+xin hoi tim xe do choi o dau,LOCATION
+xin hoi tim hop giay o dau,LOCATION
+tim sach o dau,LOCATION
+cho minh hoi tim xe oto do choi o dau,LOCATION
+cho minh hoi tim chuot o dau,LOCATION
+hay cho biet tim chai nuoc o dau,LOCATION
+cho minh hoi chuot dang o dau trong anh,LOCATION
+xe do choi dang o dau trong anh,LOCATION
+hay cho biet chai dang o dau trong anh,LOCATION
+hop dang o dau trong anh,LOCATION
+hop giay dang o dau trong anh,LOCATION
+hay cho biet xe oto do choi dang o dau trong anh,LOCATION
+hay cho biet cho biet sach nam o dau,LOCATION
+cho minh hoi cho biet chuot nam o dau,LOCATION
+ban oi cho biet chai nam o dau,LOCATION
+hay cho biet cho biet dien thoai nam o dau,LOCATION
+cho biet xe do choi nam o dau,LOCATION
+ban oi cho biet coc nuoc nam o dau,LOCATION
+hay cho biet xe oto do choi nam ben nao,LOCATION
+chuot nam ben nao,LOCATION
+dien thoai nam ben nao,LOCATION
+chuot may tinh nam ben nao,LOCATION
+cho minh hoi chai nuoc nam ben nao,LOCATION
+cho minh hoi hop giay nam ben nao,LOCATION
+hay cho biet cuon sach o ben trai hay ben phai,LOCATION
+cho toi hoi chuot may tinh o ben trai hay ben phai,LOCATION
+cho toi hoi hop o ben trai hay ben phai,LOCATION
+chai nuoc o ben trai hay ben phai,LOCATION
+chuot o ben trai hay ben phai,LOCATION
+chai o ben trai hay ben phai,LOCATION
+xac dinh vi tri chuot,LOCATION
+xin hoi xac dinh vi tri cuon sach,LOCATION
+xin hoi xac dinh vi tri xe oto do choi,LOCATION
+hay cho biet xac dinh vi tri coc,LOCATION
+xin hoi xac dinh vi tri chuot may tinh,LOCATION
+hay cho biet xac dinh vi tri sach,LOCATION
+xin hoi trong anh co nhung gi,LIST
+ban oi trong anh co nhung gi,LIST
+cho minh hoi trong anh co nhung gi,LIST
+hay cho biet trong anh co nhung gi,LIST
+trong anh co gi,LIST
+cho minh hoi trong anh co gi,LIST
+trong anh co gi,LIST
+xin hoi trong anh co gi,LIST
+cho minh hoi co nhung gi trong anh,LIST
+hay cho biet co nhung gi trong anh,LIST
+cho minh hoi co nhung gi trong anh,LIST
+co nhung gi trong anh,LIST
+co nhung vat gi,LIST
+hay cho biet co nhung vat gi,LIST
+hay cho biet co nhung vat gi,LIST
+cho toi hoi co nhung vat gi,LIST
+trong anh co nhung vat nao,LIST
+xin hoi trong anh co nhung vat nao,LIST
+trong anh co nhung vat nao,LIST
+trong anh co nhung vat nao,LIST
+ban oi liet ke cac vat the,LIST
+cho minh hoi liet ke cac vat the,LIST
+liet ke cac vat the,LIST
+liet ke cac vat the,LIST
+liet ke cac vat the trong anh,LIST
+cho toi hoi liet ke cac vat the trong anh,LIST
+xin hoi liet ke cac vat the trong anh,LIST
+liet ke cac vat the trong anh,LIST
+xin hoi liet ke nhung do vat co trong anh,LIST
+hay cho biet liet ke nhung do vat co trong anh,LIST
+liet ke nhung do vat co trong anh,LIST
+liet ke nhung do vat co trong anh,LIST
+nhung vat nao xuat hien trong anh,LIST
+ban oi nhung vat nao xuat hien trong anh,LIST
+nhung vat nao xuat hien trong anh,LIST
+nhung vat nao xuat hien trong anh,LIST
+cho minh hoi cho biet cac vat the trong anh,LIST
+hay cho biet cho biet cac vat the trong anh,LIST
+cho biet cac vat the trong anh,LIST
+cho biet cac vat the trong anh,LIST
+tren ban co nhung gi,LIST
+xin hoi tren ban co nhung gi,LIST
+tren ban co nhung gi,LIST
+tren ban co nhung gi,LIST
+ban oi tren ban co nhung do vat nao,LIST
+tren ban co nhung do vat nao,LIST
+tren ban co nhung do vat nao,LIST
+xin hoi tren ban co nhung do vat nao,LIST
+hay cho biet co nhung gi,LIST
+cho minh hoi hay cho biet co nhung gi,LIST
+hay cho biet co nhung gi,LIST
+hay cho biet co nhung gi,LIST
+xin hoi anh nay co nhung vat gi,LIST
+anh nay co nhung vat gi,LIST
+anh nay co nhung vat gi,LIST
+xin hoi anh nay co nhung vat gi,LIST
+ke ten cac vat the,LIST
+cho toi hoi ke ten cac vat the,LIST
+hay cho biet ke ten cac vat the,LIST
+hay cho biet ke ten cac vat the,LIST
+cho toi hoi nhung loai vat the nao co trong anh,LIST
+cho toi hoi nhung loai vat the nao co trong anh,LIST
+nhung loai vat the nao co trong anh,LIST
+nhung loai vat the nao co trong anh,LIST
+cho minh hoi liet ke tat ca,LIST
+liet ke tat ca,LIST
+cho minh hoi liet ke tat ca,LIST
+ban oi liet ke tat ca,LIST
+cho minh hoi trong hinh co nhung gi,LIST
+trong hinh co nhung gi,LIST
+ban oi trong hinh co nhung gi,LIST
+cho minh hoi trong hinh co nhung gi,LIST
+cho minh hoi trong khung hinh co nhung vat gi,LIST
+trong khung hinh co nhung vat gi,LIST
+ban oi trong khung hinh co nhung vat gi,LIST
+cho toi hoi trong khung hinh co nhung vat gi,LIST
+hay cho biet mo ta cac vat co trong anh,LIST
+xin hoi mo ta cac vat co trong anh,LIST
+mo ta cac vat co trong anh,LIST
+mo ta cac vat co trong anh,LIST
+hom nay troi mua khong,OUT_OF_SCOPE
+cho toi hoi hom nay troi mua khong,OUT_OF_SCOPE
+hom nay troi mua khong,OUT_OF_SCOPE
+thoi tiet hom nay the nao,OUT_OF_SCOPE
+thoi tiet hom nay the nao,OUT_OF_SCOPE
+thoi tiet hom nay the nao,OUT_OF_SCOPE
+hay cho biet may gio roi,OUT_OF_SCOPE
+ban oi may gio roi,OUT_OF_SCOPE
+xin hoi may gio roi,OUT_OF_SCOPE
+hay cho biet ban ten la gi,OUT_OF_SCOPE
+hay cho biet ban ten la gi,OUT_OF_SCOPE
+cho toi hoi ban ten la gi,OUT_OF_SCOPE
+ai la tong thong,OUT_OF_SCOPE
+ai la tong thong,OUT_OF_SCOPE
+xin hoi ai la tong thong,OUT_OF_SCOPE
+1 cong 1 bang may,OUT_OF_SCOPE
+1 cong 1 bang may,OUT_OF_SCOPE
+xin hoi 1 cong 1 bang may,OUT_OF_SCOPE
+ban oi hom nay la thu may,OUT_OF_SCOPE
+hom nay la thu may,OUT_OF_SCOPE
+hom nay la thu may,OUT_OF_SCOPE
+hay cho biet ke cho minh nghe mot cau chuyen,OUT_OF_SCOPE
+ban oi ke cho minh nghe mot cau chuyen,OUT_OF_SCOPE
+ke cho minh nghe mot cau chuyen,OUT_OF_SCOPE
+xin hoi thu do cua phap la gi,OUT_OF_SCOPE
+cho toi hoi thu do cua phap la gi,OUT_OF_SCOPE
+ban oi thu do cua phap la gi,OUT_OF_SCOPE
+cho minh hoi nau com nhu the nao,OUT_OF_SCOPE
+cho toi hoi nau com nhu the nao,OUT_OF_SCOPE
+cho toi hoi nau com nhu the nao,OUT_OF_SCOPE
+xin hoi bong da hom nay ai thang,OUT_OF_SCOPE
+xin hoi bong da hom nay ai thang,OUT_OF_SCOPE
+bong da hom nay ai thang,OUT_OF_SCOPE
+cho toi hoi gia vang hom nay bao nhieu,OUT_OF_SCOPE
+cho minh hoi gia vang hom nay bao nhieu,OUT_OF_SCOPE
+xin hoi gia vang hom nay bao nhieu,OUT_OF_SCOPE
+cho toi hoi ban bao nhieu tuoi,OUT_OF_SCOPE
+ban bao nhieu tuoi,OUT_OF_SCOPE
+ban oi ban bao nhieu tuoi,OUT_OF_SCOPE
+hay hat mot bai,OUT_OF_SCOPE
+xin hoi hay hat mot bai,OUT_OF_SCOPE
+hay hat mot bai,OUT_OF_SCOPE
+dich sang tieng anh xin chao,OUT_OF_SCOPE
+dich sang tieng anh xin chao,OUT_OF_SCOPE
+dich sang tieng anh xin chao,OUT_OF_SCOPE
+con meo kia o dau,OUT_OF_SCOPE
+ban oi con meo kia o dau,OUT_OF_SCOPE
+ban oi con meo kia o dau,OUT_OF_SCOPE
+xin hoi co bao nhieu ban trong anh,OUT_OF_SCOPE
+hay cho biet co bao nhieu ca trong anh,OUT_OF_SCOPE
+cho minh hoi co bao nhieu but trong anh,OUT_OF_SCOPE
+xin hoi co bao nhieu tui trong anh,OUT_OF_SCOPE
+cho toi hoi co bao nhieu hoa trong anh,OUT_OF_SCOPE
+hay cho biet co bao nhieu may tinh trong anh,OUT_OF_SCOPE
+co but trong anh khong,OUT_OF_SCOPE
+cho toi hoi co ban trong anh khong,OUT_OF_SCOPE
+xin hoi co den trong anh khong,OUT_OF_SCOPE
+hay cho biet co ghe trong anh khong,OUT_OF_SCOPE
+co tui trong anh khong,OUT_OF_SCOPE
+cho minh hoi co kinh trong anh khong,OUT_OF_SCOPE
+ban oi den nam o dau,OUT_OF_SCOPE
+cay nam o dau,OUT_OF_SCOPE
+hay cho biet dong ho nam o dau,OUT_OF_SCOPE
+ghe nam o dau,OUT_OF_SCOPE
+cho toi hoi but nam o dau,OUT_OF_SCOPE
+cho toi hoi tui nam o dau,OUT_OF_SCOPE
+cho toi hoi tinh tong 5 va 7,OUT_OF_SCOPE
+tinh tong 5 va 7,OUT_OF_SCOPE
+tinh tong 5 va 7,OUT_OF_SCOPE

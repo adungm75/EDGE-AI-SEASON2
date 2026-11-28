@@ -43,13 +43,29 @@ def encode(texts, vocab):
     return x
 
 
+class Lookup(tf.keras.layers.Layer):
+    """Row lookup with a plain tf.gather. keras Embedding adds negative-index handling (LESS/SELECT_V2 on int32),
+    which TFLite Micro cannot run; this lowers to a bare GATHER."""
+
+    def __init__(self, vocab_size, dim, init=None, trainable=True, **kw):
+        super().__init__(**kw)
+        self.v, self.d, self.init, self.tr = vocab_size, dim, init, trainable
+
+    def build(self, shape):
+        ini = tf.keras.initializers.Constant(self.init) if self.init is not None else "uniform"
+        self.table = self.add_weight(shape=(self.v, self.d), initializer=ini, trainable=self.tr, name="table")
+
+    def call(self, x):
+        return tf.gather(self.table, x)
+
+
 def build_model(vocab_size, mask=True, emb=32, filt=64, ks=(2, 3, 5)):
     inp = tf.keras.Input(shape=(MAXLEN,), dtype="int32", name="tokens")
-    e = tf.keras.layers.Embedding(vocab_size, emb, name="emb")(inp)
+    e = Lookup(vocab_size, emb, name="emb")(inp)
     if mask:  # 0 for PAD, 1 otherwise; a fixed lookup keeps the graph to GATHER/MUL (int8/TFLM friendly)
         table = np.ones((vocab_size, 1), dtype=np.float32)
         table[PAD] = 0
-        m = tf.keras.layers.Embedding(vocab_size, 1, weights=[table], trainable=False, name="pad_mask")(inp)
+        m = Lookup(vocab_size, 1, init=table, trainable=False, name="pad_mask")(inp)
     feats = []
     for k in ks:
         c = tf.keras.layers.Conv1D(filt, k, padding="same", use_bias=False)(e)
@@ -137,9 +153,14 @@ def run_tflite(blob, X):
 
 
 def make_data(tr_df, seed):
+    """Competition train + template augmentation + hand-written natural questions (work/intent_extra.csv, x3)."""
+    import pandas as pd
+    from intent_common import normalize
     aug, _ = augment(tr_df, seed=seed)
-    return (np.concatenate([tr_df.text.values, aug.text.values]),
-            np.concatenate([tr_df.y.values, aug.y.values]))
+    ex = pd.read_csv(OUT.parent / "intent_extra.csv")
+    et, ey = [normalize(t) for t in ex.text], [LABELS.index(i) for i in ex.intent]
+    return (np.concatenate([tr_df.text.values, aug.text.values] + [et] * 3),
+            np.concatenate([tr_df.y.values, aug.y.values] + [ey] * 3))
 
 
 if __name__ == "__main__":

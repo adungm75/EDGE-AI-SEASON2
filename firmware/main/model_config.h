@@ -15,5 +15,5 @@
 #define NMS_IOU          0.5f
 
 /* Dung cac op 2 model dang dung (doc tu file .tflite). Doi model -> AllocateTensors loi se bao op thieu */
-#define RESOLVER_SIZE    18
-#define REGISTER_OPS(r) do {     (r).AddConv2D(); (r).AddDepthwiseConv2D(); (r).AddMaxPool2D(); (r).AddAdd(); (r).AddConcatenation();  /* detection */     (r).AddPad(); (r).AddResizeNearestNeighbor(); (r).AddStridedSlice(); (r).AddQuantize();                     (r).AddLess(); (r).AddSelectV2(); (r).AddExpandDims(); (r).AddMean(); (r).AddMul();                    /* textcnn */     (r).AddGather(); (r).AddReshape(); (r).AddReduceMax(); (r).AddFullyConnected();                         } while (0)
+#define RESOLVER_SIZE    16
+#define REGISTER_OPS(r) do {     (r).AddConv2D(); (r).AddDepthwiseConv2D(); (r).AddMaxPool2D(); (r).AddAdd(); (r).AddConcatenation();  /* detection */     (r).AddPad(); (r).AddResizeNearestNeighbor(); (r).AddStridedSlice(); (r).AddQuantize();                     (r).AddExpandDims(); (r).AddMean(); (r).AddMul();                    /* textcnn */     (r).AddGather(); (r).AddReshape(); (r).AddReduceMax(); (r).AddFullyConnected();                         } while (0)
