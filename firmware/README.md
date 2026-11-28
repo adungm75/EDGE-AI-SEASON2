@@ -1,5 +1,8 @@
 # Edge AI Challenge 2026: Baseline ESP32-S3 (Detection + Intent)
 
+> **Lưu ý:** đây là README gốc của repo mẫu BTC. Phiên bản chung kết đã được sửa (camera nối vào model, detector 4 output, TextCNN 24 token, không dùng SELECT_V2). Xem `../README.md` để biết nội dung hiện tại.
+
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/clbpioneer/edge-ai-challenge-2026-baseline/blob/main/baseline.ipynb)
 [![ESP-IDF](https://img.shields.io/badge/ESP--IDF-%E2%89%A55.1-blue)](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)

@@ -6,10 +6,15 @@ ESP32-S3 phát WiFi `ESP32S3-INFER` (Access Point, không Internet), web server 
 - Nút **Run** chụp một frame từ OV7670 trên board, chạy Detect + Intent rồi trả kết quả; web hiển thị đối tượng,
   score từng đối tượng, thời gian Detect / Intent và **tổng latency**. Frame mà model vừa dùng lấy ở `/last.jpg`.
   (Vẫn có thể tải ảnh lên để thử.)
-- Detection: `work/exp_F2/detector_int8.tflite` (184,856 tham số, cùng kiến trúc `work/det_models/B_dw.yaml`), 4 output
+- Detection: `work/exp_R3/detector_int8.tflite` (184,856 tham số, cùng kiến trúc `work/det_models/B_dw.yaml`), 4 output
   (box ltrb + logit lớp ở stride 8 và 16); giải mã trong `firmware/main/logic.c` (`decode_level`, `nms_dets`).
 - Intent: TextCNN INT8 (~32K tham số, 24 token, tra embedding bằng GATHER thuần vì TFLite Micro không chạy SELECT_V2 int32; huấn luyện thêm câu hỏi tự nhiên `work/intent_extra.csv`). Tổng tham số hai model < 400K.
 - Build: `cd firmware && idf.py set-target esp32s3 && idf.py build flash` (PSRAM Octal, flash 4 MB trong `sdkconfig.defaults`).
+- Camera: `camera_grab_rgb888` (`firmware/main/cam.c`) lấy frame RGB565 320×240 và đưa vào model (thứ tự kênh khớp dữ liệu train).
+  Mặc định firmware vào chế độ AP (SSID WiFi mặc định để trống trong `main/Kconfig.projbuild`); đặt `CONFIG_WIFI_SSID` / `CONFIG_WIFI_PASSWORD`
+  trong `idf.py menuconfig` nếu muốn nối WiFi sẵn có.
+- Câu hỏi: không phân biệt hoa thường, có hoặc không dấu tiếng Việt; từ chỉ vật có nhiều cách gọi (`logic.c`, bảng `KW`).
+- Ngưỡng: `CONF_THRESH = 0.4`, NMS theo lớp (`firmware/main/model_config.h`). Latency đo trên board: Detect ~1.4 s, Intent ~10 ms.
 
 ## Khai báo dữ liệu / pretrained (vòng chung kết)
 
