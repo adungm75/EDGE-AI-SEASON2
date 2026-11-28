@@ -132,9 +132,10 @@ int camera_grab_rgb888(uint8_t *dst)
         const uint8_t *p = fb->buf;
         for (int i = 0; i < 320 * 240; i++, p += 2, dst += 3) {   /* RGB565 big-endian */
             uint16_t v = (p[0] << 8) | p[1];
-            dst[0] = ((v >> 11) & 31) * 255 / 31;
+            /* B,G,R order: matches the frames used for training (captured via fmt2jpg, which assumes BGR) */
+            dst[0] = (v & 31) * 255 / 31;
             dst[1] = ((v >> 5) & 63) * 255 / 63;
-            dst[2] = (v & 31) * 255 / 31;
+            dst[2] = ((v >> 11) & 31) * 255 / 31;
         }
     }
     esp_camera_fb_return(fb);

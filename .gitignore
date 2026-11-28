@@ -55,3 +55,20 @@
 !/work/runs/F2_neg/results.csv
 
 !/work/intent_extra.csv
+
+# Finals: detector fine-tuned on real OV7670 frames
+!/work/exp_R2/
+/work/exp_R2/*
+!/work/exp_R2/detector_int8.tflite
+!/work/exp_R2/strides.txt
+!/work/exp_R2/best.pt
+!/work/exp_R2/model.onnx
+
+!/work/runs/R2/
+/work/runs/R2/*
+!/work/runs/R2/args.yaml
+!/work/runs/R2/results.csv
+
+!/work/real/
+!/work/real_final.json
+!/work/manual_box_all.json
