@@ -72,3 +72,21 @@
 !/work/real/
 !/work/real_final.json
 !/work/manual_box_all.json
+
+# Finals: detector fine-tuned also on BTC sample frames
+!/work/exp_R3/
+/work/exp_R3/*
+!/work/exp_R3/detector_int8.tflite
+!/work/exp_R3/strides.txt
+!/work/exp_R3/best.pt
+!/work/exp_R3/model.onnx
+
+!/work/runs/R3/
+/work/runs/R3/*
+!/work/runs/R3/args.yaml
+!/work/runs/R3/results.csv
+
+!/work/real_btc/
+/work/real_btc/*
+!/work/real_btc/train/
+!/work/real_btc/train.txt

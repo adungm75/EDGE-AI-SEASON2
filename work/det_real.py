@@ -15,9 +15,12 @@ if __name__ == "__main__":
     syn = []
     for f, n in (("det_train.txt", n_syn), ("dom/train.txt", n_syn), ("dom/neg_sub.txt", n_syn // 2)):
         L = lines(WORK / f); rng.shuffle(L); syn += L[:n]
-    real = lines(WORK / realds / "train.txt") * reps
+    real = []
+    for part in realds.split(","):
+        nm, r = part.split(":") if ":" in part else (part, reps)
+        real += lines(WORK / nm / "train.txt") * int(r)
     tr = WORK / f"{name}_train.txt"; tr.write_text("\n".join(syn + real))
-    val = lines(WORK / realds / "val.txt") or lines(WORK / "dom/val.txt")[:300]
+    val = lines(WORK / "real_f1" / "val.txt")
     va = WORK / f"{name}_val.txt"; va.write_text("\n".join(val))
     yaml = WORK / f"{name}.yaml"
     yaml.write_text(f"train: {tr}\nval: {va}\nnc: 7\nnames: [bottle, cup, phone, book, mouse, box, toy_car]\n")

@@ -1,0 +1,9 @@
+D:\EDGE AI\work\real_btc\train\images\btc1.jpg
+D:\EDGE AI\work\real_btc\train\images\btc2.jpg
+D:\EDGE AI\work\real_btc\train\images\btc3.jpg
+D:\EDGE AI\work\real_btc\train\images\btc4.jpg
+D:\EDGE AI\work\real_btc\train\images\btc5.jpg
+D:\EDGE AI\work\real_btc\train\images\btc6.jpg
+D:\EDGE AI\work\real_btc\train\images\btc7.jpg
+D:\EDGE AI\work\real_btc\train\images\btc8.jpg
+D:\EDGE AI\work\real_btc\train\images\btc9.jpg

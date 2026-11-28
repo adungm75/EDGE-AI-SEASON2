@@ -13,12 +13,13 @@ ESP32-S3 phát WiFi `ESP32S3-INFER` (Access Point, không Internet), web server 
 
 ## Khai báo dữ liệu / pretrained (vòng chung kết)
 
-- Detection cuối (R2, `work/exp_R2/detector_int8.tflite`, 184,856 tham số) được **fine-tune từ trọng số của chính đội**
+- Detection cuối (R3, `work/exp_R3/detector_int8.tflite`; R2 là bản trước đó, 184,856 tham số) được **fine-tune từ trọng số của chính đội**
   (F2 ← `work/exp_B/best_ep155.pt`, train từ đầu ở vòng loại), không dùng trọng số pretrained bên ngoài.
 - Dữ liệu: ảnh `train/` của BTC, thêm (1) bản sao **làm xấu giống camera OV7670** (`work/dom_make.py`), (2) **dữ liệu ngoài**:
   texture DTD (Cimpoi et al. 2014) làm ảnh nền (`work/neg_make.py`), và (3) **105 ảnh thật chụp bằng chính camera OV7670** của đội
   (`work/real/`, nhãn trong `work/real_final.json`: 5 lớp gán nháp bằng YOLOv8x COCO rồi lọc, lớp `box` gán tay;
   `work/real_pseudo.py`, `real_clean.py`, `real_build.py`, `det_real.py`). Đánh giá: `work/eval_dom.py`.
+  R3 fine-tune thêm trên 9 ảnh mẫu OV7670 do BTC cung cấp (`preview_image_final`, nhãn gán tay, `work/real_btc/`).
 - Firmware (`firmware/`) đảo thứ tự kênh R/B khi lấy frame camera để khớp với ảnh dùng khi train (ảnh train lấy qua `fmt2jpg` BGR).
 - Intent TextCNN trên board không còn dùng SELECT_V2/LESS (TFLM không hỗ trợ int32): Embedding thay bằng `tf.gather`.
 
